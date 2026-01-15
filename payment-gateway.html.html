@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Secure Payment</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <style>
+    * {
+      box-sizing: border-box;
+      font-family: Arial, sans-serif;
+    }
+
+    body {
+      margin: 0;
+      background: linear-gradient(135deg, #6a11cb, #2575fc);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+    }
+
+    .payment-box {
+      background: #fff;
+      width: 100%;
+      max-width: 400px;
+      padding: 25px;
+      border-radius: 15px;
+      text-align: center;
+      box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+    }
+
+    .payment-box h2 {
+      margin-bottom: 5px;
+      color: #333;
+    }
+
+    .payment-box p {
+      color: #666;
+      font-size: 14px;
+    }
+
+    .qr-box {
+      margin: 20px 0;
+    }
+
+    .qr-box img {
+      width: 200px;
+      height: 200px;
+      border: 2px dashed #6a11cb;
+      padding: 10px;
+      border-radius: 10px;
+    }
+
+    .upi-input {
+      margin: 20px 0;
+    }
+
+    .upi-input input {
+      width: 100%;
+      padding: 12px;
+      font-size: 16px;
+      border: 1px solid #ccc;
+      border-radius: 8px;
+      outline: none;
+    }
+
+    .upi-input input:focus {
+      border-color: #6a11cb;
+    }
+
+    .pay-btn {
+      background: #6a11cb;
+      color: #fff;
+      border: none;
+      padding: 12px;
+      width: 100%;
+      font-size: 16px;
+      border-radius: 8px;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    .pay-btn:hover {
+      background: #2575fc;
+    }
+
+    .secure {
+      margin-top: 15px;
+      font-size: 13px;
+      color: green;
+    }
+  </style>
+</head>
+
+<body>
+
+  <div class="payment-box">
+    <h2>Make a Payment</h2>
+    <p>Scan QR or enter UPI ID</p>
+
+    
+    <div class="qr-box">
+      <img src="Sadique's QR.jpeg" alt="UPI QR Code">
+    </div>
+
+    
+    <div class="upi-input">
+      <input type="text" placeholder="Enter your UPI ID (example@upi)">
+    </div>
+
+
+    <button class="pay-btn">Pay Now</button>
+
+    <div class="secure">
+      🔒 100% Secure Payment
+    </div>
+  </div>
+
+</body>
+</html>

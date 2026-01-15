@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Programming Courses Landing Page</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; font-family: Arial, Helvetica, sans-serif; }
+    body { background: #f4f7fb; color: #333; }
+
+    header {
+      background: linear-gradient(135deg, #1d2671, #c33764);
+      color: #fff;
+      padding: 70px 20px;
+      text-align: center;
+    }
+
+    header h1 { font-size: 42px; margin-bottom: 10px; }
+    header p { font-size: 18px; }
+
+    .container { max-width: 1200px; margin: auto; padding: 50px 20px; }
+
+    .courses {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 25px;
+    }
+
+    .course-card {
+      background: #fff;
+      padding: 28px;
+      border-radius: 14px;
+      box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .course-card:hover {
+      transform: translateY(-10px);
+      box-shadow: 0 15px 30px rgba(0,0,0,0.12);
+    }
+
+    .course-card h3 { color: #1d2671; margin-bottom: 10px; }
+    .course-card p { font-size: 14px; line-height: 1.6; }
+
+    .why {
+      margin-top: 70px;
+      background: #fff;
+      padding: 45px;
+      border-radius: 14px;
+      box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+    }
+
+    .why h2 { text-align: center; margin-bottom: 30px; }
+
+    .why ul {
+      list-style: none;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 18px;
+    }
+
+    .why li {
+      background: #f4f7fb;
+      padding: 16px;
+      border-radius: 10px;
+    }
+
+    .cta {
+      margin-top: 70px;
+      background: linear-gradient(135deg, #c33764, #1d2671);
+      color: #fff;
+      text-align: center;
+      padding: 60px 20px;
+      border-radius: 14px;
+    }
+
+    .cta h2 { font-size: 34px; margin-bottom: 15px; }
+
+    .cta button {
+      margin-top: 20px;
+      padding: 15px 35px;
+      font-size: 16px;
+      border: none;
+      border-radius: 30px;
+      background: #ffcc00;
+      cursor: pointer;
+    }
+
+    footer {
+      background: #1d2671;
+      color: #fff;
+      text-align: center;
+      padding: 22px;
+      margin-top: 50px;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>Professional Programming Courses</h1>
+  <p>Become a skilled programmer with industry‑oriented training</p>
+</header>
+
+<section class="container">
+  <h2 style="text-align:center; margin-bottom:35px;">Our Programming Courses</h2>
+
+  <div class="courses">
+    <div class="course-card">
+      <h3>C Programming</h3>
+      <p>Learn fundamentals of programming, logic building, arrays, pointers, structures & file handling.</p>
+    </div>
+
+    <div class="course-card">
+      <h3>C++ Programming</h3>
+      <p>Object-oriented programming concepts including classes, inheritance, polymorphism & STL.</p>
+    </div>
+
+    <div class="course-card">
+      <h3>Java Programming</h3>
+      <p>Core Java, OOPs, multithreading, exception handling & basic Java frameworks.</p>
+    </div>
+
+    <div class="course-card">
+      <h3>Python Programming</h3>
+      <p>Python basics to advanced, automation, data handling, and real‑world projects.</p>
+    </div>
+
+    <div class="course-card">
+      <h3>Web Development</h3>
+      <p>HTML, CSS, JavaScript, Bootstrap, basic backend & full website projects.</p>
+    </div>
+
+    <div class="course-card">
+      <h3>Data Structures</h3>
+      <p>Learn arrays, stacks, queues, linked lists, trees & algorithms for interviews.</p>
+    </div>
+
+    <div class="course-card">
+      <h3>Database (SQL)</h3>
+      <p>MySQL / SQL Server basics, queries, joins, normalization & database projects.</p>
+    </div>
+
+    <div class="course-card">
+      <h3>Full Stack Development</h3>
+      <p>Frontend + Backend training with live projects and deployment basics.</p>
+    </div>
+  </div>
+
+  <div class="why">
+    <h2>Why Choose Our Programming Course?</h2>
+    <ul>
+      <li>✔ Beginner to Advanced Level Training</li>
+      <li>✔ Practical Coding & Live Projects</li>
+      <li>✔ Interview & Placement Preparation</li>
+      <li>✔ Experienced Industry Trainers</li>
+      <li>✔ Affordable Fees & Flexible Timings</li>
+      <li>✔ Certificate After Course Completion</li>
+    </ul>
+  </div>
+
+  <div class="cta">
+    <h2>Build Your Career in Programming</h2>
+    <p>Join now and start your journey as a professional developer</p>
+    <button>Enroll Now</button>
+  </div>
+</section>
+
+<footer>
+  <p>© 2026 Programming Training Institute | All Rights Reserved</p>
+</footer>
+
+</body>
+</html>

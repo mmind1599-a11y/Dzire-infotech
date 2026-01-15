@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dzire Infotech Computer Institute</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <style>
+    *{margin:0;padding:0;box-sizing:border-box;font-family:'Poppins',sans-serif}
+    body{background:#f4f7fb;color:#222}
+
+    header{
+      background:linear-gradient(135deg,#0f4c81,#1fa2ff);
+      color:#fff;
+      padding:60px 90px
+    }
+
+    nav{
+      display:flex;
+      justify-content:space-between;
+      align-items:center;
+      margin-bottom:60px
+    }
+
+    nav h1{font-size:32px;font-weight:700}
+    nav ul{list-style:none;display:flex;gap:35px}
+    nav li{cursor:pointer;font-weight:500}
+
+    .hero{
+      display:grid;
+      grid-template-columns:1.4fr 1fr;
+      gap:50px;
+      align-items:center
+    }
+
+    .hero h2{font-size:48px;line-height:1.2;margin-bottom:20px}
+    .hero p{font-size:18px;line-height:1.7;margin-bottom:30px}
+
+    .btn{
+      background:#ffcc00;
+      color:#000;
+      padding:15px 36px;
+      border:none;
+      border-radius:30px;
+      font-size:16px;
+      font-weight:600;
+      cursor:pointer;
+      box-shadow:0 8px 18px rgba(0,0,0,.25)
+    }
+
+    .hero img{
+      width:100%;
+      border-radius:20px;
+      box-shadow:0 18px 40px rgba(0,0,0,.35)
+    }
+
+    section{padding:90px}
+
+    .section-title{text-align:center;margin-bottom:60px}
+    .section-title h3{font-size:38px;margin-bottom:10px}
+    .section-title p{color:#555}
+
+    .courses{
+      display:grid;
+      grid-template-columns:repeat(4,1fr);
+      gap:35px
+    }
+
+    .card{
+      background:#fff;
+      border-radius:20px;
+      overflow:hidden;
+      box-shadow:0 12px 28px rgba(0,0,0,.12);
+      transition:.3s
+    }
+
+    .card:hover{transform:translateY(-8px)}
+
+    .card img{
+      width:100%;
+      height:170px;
+      object-fit:cover
+    }
+
+    .card-content{padding:25px;text-align:center}
+    .card h4{color:#0f4c81;margin-bottom:10px}
+    .card p{font-size:14px;color:#555}
+
+    .fire-section{
+      background:#fff3f3
+    }
+
+    .fire-banner{
+      max-width:60%;
+      border-radius:22px;
+      position: relative; left: 220px;
+      box-shadow:0 15px 35px rgba(0,0,0,.25)
+    }
+
+    .features{background:#eaf2ff}
+
+    .feature-grid{
+      display:grid;
+      grid-template-columns:repeat(3,1fr);
+      gap:35px
+    }
+
+    .feature{
+      background:#fff;
+      padding:35px;
+      border-radius:22px;
+      box-shadow:0 12px 30px rgba(0,0,0,.12)
+    }
+
+    footer{
+      background:#0f4c81;
+      color:#fff;
+      padding:40px 90px;
+      display:flex;
+      justify-content:space-between;
+      flex-wrap:wrap
+    }
+
+    @media(max-width:1024px){
+      header,section,footer{padding:50px 30px}
+      .hero{grid-template-columns:1fr}
+      .courses{grid-template-columns:repeat(2,1fr)}
+      .feature-grid{grid-template-columns:1fr}
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <nav>
+    <h1>Dzire Infotech</h1>
+    <ul>
+      <li>Home</li>
+      <li>Courses</li>
+      <li>Fire Safety</li>
+      <li>Contact</li>
+    </ul>
+  </nav>
+
+  <div class="hero">
+    <div>
+      <h2>Build Your Career with IT & Safety Skills</h2>
+      <p>Dzire Infotech Computer Institute provides professional computer education and government‑approved Fire & Safety courses with practical training and career guidance.</p>
+      <a href="enroll now btn.html"><button class="btn">Enroll Now</button></a>
+    </div>
+    <img src="computer class.jpg" alt="Computer Institute" />
+  </div>
+</header>
+
+<section>
+  <div class="section-title">
+    <h3>Popular Computer Courses</h3>
+    <p>Industry‑oriented programs for students & professionals</p>
+  </div>
+
+  <div class="courses">
+    <div class="card">
+      <a href="computer course.html"><img src="https://images.unsplash.com/photo-1519389950473-47ba0277781c"/></a>
+      <div class="card-content">
+        <h4>Basic Computer</h4>
+        <p>MS Office, Internet, Typing & Fundamentals</p>
+      </div>
+    </div>
+    <div class="card">
+      <a href="programing courses.html"><img src="https://images.unsplash.com/photo-1515879218367-8466d910aaa4" /></a>
+      <div class="card-content">
+        <h4>Programming</h4>
+        <p>C, C++, Java, Python & Web Development</p>
+      </div>
+    </div>
+    <div class="card">
+      <a href="Accounting course.html"><img src="https://images.unsplash.com/photo-1554224154-22dec7ec8818" ></a>
+      <div class="card-content">
+        <h4>Accounting</h4>
+        <p>Tally, GST & Practical Accounting</p>
+      </div>
+    </div>
+    <div class="card">
+      <a href="Graphic designing course.html"><img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f" /></a>
+      <div class="card-content">
+        <h4>Graphic Design</h4>
+        <p>Photoshop, CorelDraw & UI Design</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="fire-section">
+  <div class="section-title">
+    <h3>Fire & Safety Courses</h3>
+    <p>Government Approved • Job Oriented • Practical Training</p>
+  </div>
+
+  <!-- Main Fire Safety Banner -->
+  <img class="fire-banner" src="fire safety course.jpg" alt="Fire Safety Course" />
+
+  <div class="courses" style="margin-top:50px">
+    <div class="card">
+      <img src="fire training.jpg" alt="Fire Fighting Training" />
+      <div class="card-content">
+        <h4>Fire Fighting Training</h4>
+        <p>Live fire drills, extinguisher handling, hose operation and rescue techniques.</p>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="industrial safety.jpg" alt="Industrial Safety" />
+      <div class="card-content">
+        <h4>Industrial Safety</h4>
+        <p>Industrial hazards control, PPE usage, safety rules and emergency preparedness.</p>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="fire safety officer.webp" alt="Fire Safety Officer Course" />
+      <div class="card-content">
+        <h4>Fire Safety Officer Course</h4>
+        <p>Diploma, Post‑Diploma & Advanced Diploma courses with certification.</p>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="Emergency-Drill-1.webp" alt="Emergency & Rescue Drills" />
+      <div class="card-content">
+        <h4>Emergency & Rescue Drills</h4>
+        <p>Evacuation drills, rescue operations and disaster management training.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="features">
+  <div class="section-title">
+    <h3>Why Choose Dzire Infotech?</h3>
+    <p>Trusted institute for skills & career growth</p>
+  </div>
+
+  <div class="feature-grid">
+    <div class="feature">
+      <h4>✔ Government Approved Courses</h4>
+      <p>Recognized certifications for better job opportunities.</p>
+    </div>
+    <div class="feature">
+      <h4>✔ Practical Training</h4>
+      <p>Live projects, labs & safety drills.</p>
+    </div>
+    <div class="feature">
+      <h4>✔ Affordable Fees</h4>
+      <p>Quality education at student‑friendly cost.</p>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <p>© 2026 Dzire Infotech Computer Institute. All Rights Reserved.</p>
+  <p>📞 +91‑9026187944 | ✉ info@dzireinfotech.co.in</p>
+</footer>
+
+</body>
+</html>

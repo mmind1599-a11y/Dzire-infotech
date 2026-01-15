@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Computer Courses Landing Page</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; font-family: Arial, Helvetica, sans-serif; }
+    body { background: #f4f6f8; color: #333; }
+    header {
+      background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+      color: #fff;
+      padding: 60px 20px;
+      text-align: center;
+    }
+    header h1 { font-size: 40px; margin-bottom: 10px; }
+    header p { font-size: 18px; }
+
+    .container { max-width: 1200px; margin: auto; padding: 40px 20px; }
+
+    .courses {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 80px;
+    }
+
+    .course-card {
+      background: #fff;
+      padding: 25px;
+      border-radius: 12px;
+      box-shadow: 0 8px 20px rgba(0,0,0,0.08);
+      transition: transform 0.3s ease;
+    }
+
+    .course-card:hover { transform: translateY(-8px); }
+
+    .course-card h3 {
+      color: #2c5364;
+      margin-bottom: 10px;
+    }
+
+    .course-card p {
+      font-size: 14px;
+      line-height: 1.6;
+    }
+
+    .features {
+      margin-top: 60px;
+      background: #fff;
+      padding: 40px;
+      border-radius: 12px;
+      box-shadow: 0 8px 20px rgba(0,0,0,0.08);
+    }
+
+    .features h2 { text-align: center; margin-bottom: 25px; }
+
+    .features ul {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 50px;
+      list-style: none;
+    }
+
+    .features li {
+      background: #f4f6f8;
+      padding: 15px;
+      border-radius: 8px;
+    }
+
+    .cta {
+      margin-top: 60px;
+      text-align: center;
+      background: linear-gradient(135deg, #2c5364, #203a43);
+      color: #fff;
+      padding: 50px 20px;
+      border-radius: 12px;
+    }
+
+    .cta h2 { font-size: 32px; margin-bottom: 15px; }
+
+    .cta button {
+      background: #ffcc00;
+      border: none;
+      padding: 15px 30px;
+      font-size: 16px;
+      border-radius: 30px;
+      cursor: pointer;
+      margin-top: 15px;
+    }
+
+    footer {
+      text-align: center;
+      padding: 20px;
+      background: #203a43;
+      color: #fff;
+      margin-top: 40px;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>Professional Computer Courses</h1>
+  <p>Upgrade your skills with job-oriented computer training</p>
+</header>
+
+<section class="container">
+  <h2 style="text-align:center; margin-bottom:30px;">Our Popular Courses</h2>
+
+  <div class="courses">
+    <div class="course-card">
+      <h3>MS Office</h3>
+      <p>Learn MS Word, Excel, PowerPoint & Outlook with practical projects and office-level training.</p>
+    </div>
+
+    <div class="course-card">
+      <h3>Computer Fundamentals</h3>
+      <p>Basics of computer, hardware, software, operating system, internet & digital knowledge.</p>
+    </div>
+
+    <div class="course-card">
+      <h3>Hindi Typing</h3>
+      <p>Professional Hindi typing course (Kruti Dev / Mangal) with speed & accuracy practice.</p>
+    </div>
+
+    <div class="course-card">
+      <h3>English Typing</h3>
+      <p>Improve English typing speed with practical exercises and real-time tests.</p>
+    </div>
+
+    <div class="course-card">
+      <h3>Internet & Email</h3>
+      <p>Learn internet browsing, email handling, online forms, and digital services.</p>
+    </div>
+
+    <div class="course-card">
+      <h3>Advanced Excel</h3>
+      <p>Formulas, charts, data analysis, pivot tables & professional Excel skills.</p>
+    </div>
+  </div>
+
+  <div class="features">
+    <h2>Why Choose Our Institute?</h2>
+    <ul>
+      <li>✔ Practical & Job-Oriented Training</li>
+      <li>✔ Experienced & Certified Trainers</li>
+      <li>✔ Affordable Course Fees</li>
+      <li>✔ Small Batch Size</li>
+      <li>✔ Certificate After Completion</li>
+      <li>✔ Flexible Batch Timings</li>
+    </ul>
+  </div>
+
+  <div class="cta">
+    <h2>Start Your Computer Career Today</h2>
+    <p>Enroll now and gain professional computer skills</p>
+    <button>Enroll Now</button>
+  </div>
+</section>
+
+<footer>
+  <p>© 2026 Computer Training Institute | All Rights Reserved</p>
+</footer>
+
+</body>
+</html>

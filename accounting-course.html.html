@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Accounting Courses Landing Page</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; font-family: Arial, Helvetica, sans-serif; }
+    body { background: #f5f7fa; color: #333; }
+
+    header {
+      background: linear-gradient(135deg, #0f4c75, #3282b8);
+      color: #fff;
+      padding: 70px 20px;
+      text-align: center;
+    }
+
+    header h1 { font-size: 42px; margin-bottom: 10px; }
+    header p { font-size: 18px; }
+
+    .container { max-width: 1200px; margin: auto; padding: 50px 20px; }
+
+    .courses {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 25px;
+    }
+
+    .course-card {
+      background: #fff;
+      padding: 28px;
+      border-radius: 14px;
+      box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .course-card:hover {
+      transform: translateY(-10px);
+      box-shadow: 0 15px 30px rgba(0,0,0,0.12);
+    }
+
+    .course-card h3 { color: #0f4c75; margin-bottom: 10px; }
+    .course-card p { font-size: 14px; line-height: 1.6; }
+
+    .why {
+      margin-top: 70px;
+      background: #fff;
+      padding: 45px;
+      border-radius: 14px;
+      box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+    }
+
+    .why h2 { text-align: center; margin-bottom: 30px; }
+
+    .why ul {
+      list-style: none;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 18px;
+    }
+
+    .why li {
+      background: #f5f7fa;
+      padding: 16px;
+      border-radius: 10px;
+    }
+
+    .cta {
+      margin-top: 70px;
+      background: linear-gradient(135deg, #3282b8, #0f4c75);
+      color: #fff;
+      text-align: center;
+      padding: 60px 20px;
+      border-radius: 14px;
+    }
+
+    .cta h2 { font-size: 34px; margin-bottom: 15px; }
+
+    .cta button {
+      margin-top: 20px;
+      padding: 15px 35px;
+      font-size: 16px;
+      border: none;
+      border-radius: 30px;
+      background: #ffcc00;
+      cursor: pointer;
+    }
+
+    footer {
+      background: #0f4c75;
+      color: #fff;
+      text-align: center;
+      padding: 22px;
+      margin-top: 50px;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>Professional Accounting Courses</h1>
+  <p>Become a job-ready accountant with practical training</p>
+</header>
+
+<section class="container">
+  <h2 style="text-align:center; margin-bottom:35px;">Our Accounting Courses</h2>
+
+  <div class="courses">
+    <div class="course-card">
+      <h3>Tally Prime with GST</h3>
+      <p>Complete accounting training including vouchers, GST returns, taxation, payroll & real business cases.</p>
+    </div>
+
+    <div class="course-card">
+      <h3>GST Practitioner Course</h3>
+      <p>GST registration, returns filing, e-invoicing, ITC & compliance procedures.</p>
+    </div>
+
+    <div class="course-card">
+      <h3>ASAP Accounting</h3>
+      <p>Advanced practical accounting program for office, industry & CA firm work.</p>
+    </div>
+
+    <div class="course-card">
+      <h3>Income Tax</h3>
+      <p>ITR filing, deductions, TDS, PAN, practical income tax computation.</p>
+    </div>
+
+    <div class="course-card">
+      <h3>Busy Accounting</h3>
+      <p>Busy software training with inventory, GST & business accounting practice.</p>
+    </div>
+
+    <div class="course-card">
+      <h3>Advanced Excel for Accounts</h3>
+      <p>Excel formulas, MIS reports, dashboards & accounting data analysis.</p>
+    </div>
+
+    <div class="course-card">
+      <h3>Manual Accounting</h3>
+      <p>Basic accounting concepts, journal entries, ledger, trial balance & final accounts.</p>
+    </div>
+
+    <div class="course-card">
+      <h3>Corporate Accounting</h3>
+      <p>Company accounts, balance sheet, audit basics & statutory compliance.</p>
+    </div>
+  </div>
+
+  <div class="why">
+    <h2>Why Choose Our Accounting Course?</h2>
+    <ul>
+      <li>✔ Practical & Industry-Oriented Training</li>
+      <li>✔ Real-Time GST & Tax Filing Practice</li>
+      <li>✔ Experienced Chartered Accountants</li>
+      <li>✔ Job & Interview Preparation</li>
+      <li>✔ Affordable Fees & Flexible Timings</li>
+      <li>✔ Certificate After Completion</li>
+    </ul>
+  </div>
+
+  <div class="cta">
+    <h2>Start Your Career in Accounting</h2>
+    <p>Enroll now and become a professional accountant</p>
+    <button>Enroll Now</button>
+  </div>
+</section>
+
+<footer>
+  <p>© 2026 Accounting Training Institute | All Rights Reserved</p>
+</footer>
+
+</body>
+</html>
